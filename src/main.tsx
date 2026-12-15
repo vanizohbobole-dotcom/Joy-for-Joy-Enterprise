@@ -1,6 +1,8 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import { ArrowRight, Check, ChevronDown, Handshake, Leaf, Mail, MapPin, Menu, Phone, ShieldCheck, Sprout, Star, Users, X } from 'lucide-react';
+import heroArt from './assets/homepage-hero.jpg';
+import youngCrops from './assets/young-crops.jpg';
 import './styles.css';
 
 const phone = '+256761610061';
@@ -52,7 +54,7 @@ function App() {
 
     <main>
       <section className="hero" id="home" aria-label="Joy for Joy organic powder fertilizer">
-        <img className="hero-art" src="/homepage-hero.jpg" alt="Joy for Joy Enterprise organic powder fertilizer, with a farmer and thriving green crops" />
+        <img className="hero-art" src={heroArt} alt="Joy for Joy Enterprise organic powder fertilizer, with a farmer and thriving green crops" />
         <a className="hero-action" href={`tel:${phone}`} aria-label="Call Joy for Joy Enterprise to order organic fertilizer"><span className="sr-only">Call to order</span></a>
       </section>
 
@@ -71,7 +73,7 @@ function App() {
             <p>We produce and supply high-quality organic powder fertilizer to support farmers and promote sustainable agriculture.</p>
             <a className="pill-link" href="#contact">Learn More <ArrowRight size={18} /></a>
           </article>
-          <div className="crop-photo" role="img" aria-label="Young crop growing in rich, healthy soil" />
+          <div className="crop-photo" style={{ backgroundImage: `linear-gradient(0deg, #063b1c18, #063b1c00), url(${youngCrops})` }} role="img" aria-label="Young crop growing in rich, healthy soil" />
           <article className="products-card" id="products">
             <h2>Our Products</h2>
             <ul>
